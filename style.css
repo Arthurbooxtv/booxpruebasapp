@@ -1,0 +1,33 @@
+
+body {
+  font-family: sans-serif;
+  padding: 10px;
+  max-width: 480px;
+  margin: auto;
+  background: #f9f9f9;
+}
+h1 {
+  color: #8b2fff;
+  text-align: center;
+}
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 15px;
+}
+input, select, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+button {
+  background-color: #8b2fff;
+  color: white;
+  margin-top: 20px;
+}
+textarea {
+  height: 250px;
+}

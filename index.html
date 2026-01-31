@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Boox TV - Accesos de prueba</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Boox TV Accesos</h1>
+
+  <label>Usuario</label>
+  <input type="text" id="usuario" placeholder="Usuario de prueba" />
+
+  <label>Contraseña</label>
+  <input type="text" id="contrasena" placeholder="Contraseña de prueba" />
+
+  <label>Plan</label>
+  <select id="plan">
+    <option>boox tv-Sports ⚽️</option>
+    <option>boox tv-MÁX</option>
+    <option>boox tv-Balance</option>
+  </select>
+
+  <label>Aplicación</label>
+  <select id="app">
+    <option value="SMARTERS PRO SAMSUNG/LG">SMARTERS PRO SAMSUNG/LG</option>
+        <option value="XCIPTV PLAYER">XCIPTV PLAYER</option>
+<option value="BOOX TV APP ANDROID/FIRE STICK">BOOX TV APP ANDROID/FIRE STICK</option>
+    <option value="000 PLAYER">000 PLAYER</option>
+    <option value="BOOX TV ROKU">BOOX TV ROKU</option>
+    <option value="PC-APP BOOX TV">PC-APP BOOX TV</option>
+    <option value="PC-APP INSTALADA">PC-APP INSTALADA</option>
+    <option value="SMARTERS PLAYER">SMARTERS PLAYER</option>
+  </select>
+
+  <label>Mensaje generado</label>
+  <textarea id="mensaje" readonly></textarea>
+
+  <button onclick="generar()">Generar mensaje</button>
+  <button onclick="copiarMensaje()">Copiar mensaje</button>
+
+  <script src="mensajes_boox.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
